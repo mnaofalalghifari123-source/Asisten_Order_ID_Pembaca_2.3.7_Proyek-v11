@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asisten Order ID 2.3.7</string>
+    <string name="header_title">Asisten Order ID</string>
+    <string name="header_subtitle">Asisten Gestur Tap &amp; Swipe Lalamove Driver • v2.3.7 • Android 15</string>
+    <string name="accessibility_service_label">Asisten Order ID 2.3.7 (Gestur Tap &amp; Swipe)</string>
+    <string name="accessibility_service_description">Asisten gestur tap &amp; swipe otomatis untuk Lalamove Driver Indonesia (v2.3.7). Tidak membaca teks order: layanan ini hanya mendeteksi perpindahan halaman Lalamove, lalu mengetuk kartu order teratas dan/atau menggeser tombol Ambil Order pada posisi yang Anda kalibrasi sendiri.</string>
+</resources>
